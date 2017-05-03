@@ -8,4 +8,4 @@ Welcome to the poc-kub wiki!
 
 1 interface nat et 1 bridgé (1 seule devrait suffire, à voir)
 
-# rpm-ostree upgrade
+    # rpm-ostree upgrade
