@@ -6,6 +6,8 @@ Welcome to the poc-kub wiki!
 - atomic02.lesnullos
 - atomic03.lesnullos
 
-1 interface nat et 1 bridgé (1 seule devrait suffire, à voir)
+1 interface bridgée 
 
+upgrade de l'os:
     # rpm-ostree upgrade
+
